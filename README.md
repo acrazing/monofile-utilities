@@ -6,4 +6,4 @@ A utilities library for some misc functions.
 
 ## License
 
-[MIT](./LICENSE)
+[MITNC-1.0](./LICENSE)

@@ -49,7 +49,7 @@
     "validate",
     "nonenumerable"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@types/benchmark": "^1.0.31",
     "@types/express": "^4.17.6",
